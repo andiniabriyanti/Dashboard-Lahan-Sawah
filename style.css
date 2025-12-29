@@ -1,0 +1,140 @@
+css
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  background-color: #80A1BA !important;
+  color: white !important;
+  padding: 10px 20px !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.navbar .logo {
+  font-size: 1.3rem !important;
+  font-weight: bold !important;
+  text-align: left !important;
+}
+
+.navbar .menu {
+  display: flex !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.navbar .menu li {
+  margin: 0 10px !important;
+}
+
+.navbar .menu a {
+  color: white !important;
+  text-decoration: none !important;
+  padding: 8px 15px !important;
+  border-radius: 5px !important;
+  transition: all 0.3s ease-in-out !important;
+}
+
+.navbar .menu a:hover {
+  background-color: #6a8ea4 !important;
+}
+
+.navbar .menu-toggle {
+  display: none !important;
+  font-size: 1.6rem !important;
+  cursor: pointer !important;
+}
+
+/* ===== Responsive Navbar ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap !important;
+  }
+
+  .navbar .menu {
+    flex-direction: column !important;
+    display: none !important;
+    width: 100% !important;
+    background-color: #80A1BA !important;
+    margin-top: 10px !important;
+  }
+
+  .navbar .menu.active {
+    display: flex !important;
+  }
+
+  .navbar .menu li {
+    text-align: center !important;
+    margin: 10px 0 !important;
+  }
+
+  .navbar .menu-toggle {
+    display: block !important;
+  }
+}
+
+/* ===== Container Card ===== */
+.container {
+  margin-top: 20px;
+}
+
+.bg-white {
+  background-color: #fff !important;
+  border-radius: 10px !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1) !important;
+}
+
+h2 {
+  color: #4b6277 !important;
+  font-weight: 600 !important;
+}
+
+/* ===== Tabel Data ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+table th,
+table td {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+table thead {
+  background-color: #80A1BA;
+  color: white;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f2f6f9;
+}
+
+table tbody tr:hover {
+  background-color: #e8f0f5;
+}
+
+/* ===== Scroll Table ===== */
+.overflow-y-auto {
+  overflow-y: auto;
+}
+
+.border {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* ===== Chart Area ===== */
+canvas {
+  margin-top: 10px;
+}

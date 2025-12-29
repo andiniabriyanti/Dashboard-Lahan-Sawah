@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Pemetaan Luas Lahan Sawah Per Kemantren Di Kota Yogyakarta Tahun 2024</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar">
+    <div class="logo">
+      Dashboard Pemetaan Luas Lahan Sawah Kota Yogyakarta 2024
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">&#9776;</div>
+    <ul class="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="https://andiniabriyanti.github.io/Web-Lahan-Sawah/">Lihat Peta Lengkap</a></li>
+      <li><a href="https://instagram.com/abricya_">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== Konten Utama ===== -->
+  <div class="container mx-auto mt-6 grid grid-cols-1 gap-6">
+
+    <!-- ===== Peta ===== -->
+    <div class="bg-white p-4 shadow rounded">
+      <h2 class="text-lg font-semibold mb-4 text-[#80A1BA]">
+        Peta Luas Lahan Sawah per Kemantren
+      </h2>
+
+      <iframe 
+        src="https://andiniabriyanti.github.io/Web-Lahan-Sawah/" 
+        class="w-full h-96 border rounded"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <!-- ===== Tabel Data ===== -->
+    <div class="bg-white p-4 shadow rounded mb-6">
+      <h2 class="text-lg font-semibold mb-4 text-[#80A1BA]">
+        Data Luas Lahan Sawah Kota Yogyakarta
+      </h2>
+
+      <div class="overflow-y-auto h-80 border rounded">
+        <table class="table-auto w-full border">
+          <thead style="background-color:#80A1BA; color:white;">
+            <tr>
+              <th class="px-4 py-2 border">No</th>
+              <th class="px-4 py-2 border">Kemantren</th>
+              <th class="px-4 py-2 border">Luas Sawah (Ha)</th>
+              <th class="px-4 py-2 border">Kategori</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Danurejan</td><td>0.00</td><td>Sangat Kecil</td></tr>
+            <tr><td>2</td><td>Gedongtengen</td><td>0.00</td><td>Sangat Kecil</td></tr>
+            <tr><td>3</td><td>Gondokusuman</td><td>0.00</td><td>Sangat Kecil</td></tr>
+            <tr><td>4</td><td>Gondomanan</td><td>0.00</td><td>Sangat Kecil</td></tr>
+            <tr><td>5</td><td>Jetis</td><td>0.00</td><td>Sangat Kecil</td></tr>
+            <tr><td>6</td><td>Kotagede</td><td>5.05</td><td>Sedang</td></tr>
+            <tr><td>7</td><td>Kraton</td><td>0.00</td><td>Sangat Kecil</td></tr>
+            <tr><td>8</td><td>Mantrijeron</td><td>0.50</td><td>Kecil</td></tr>
+            <tr><td>9</td><td>Mergangsan</td><td>4.00</td><td>Kecil</td></tr>
+            <tr><td>10</td><td>Ngampilan</td><td>0.00</td><td>Sangat Kecil</td></tr>
+            <tr><td>11</td><td>Pakualaman</td><td>0.00</td><td>Sangat Kecil</td></tr>
+            <tr><td>12</td><td>Tegalrejo</td><td>7.57</td><td>Sedang</td></tr>
+            <tr><td>13</td><td>Umbulharjo</td><td>17.05</td><td>Luas</td></tr>
+            <tr><td>14</td><td>Wirobrajan</td><td>0.00</td><td>Sangat Kecil</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===== Script ===== -->
+  <script>
+    function toggleMenu() {
+      document.querySelector('.menu').classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>
